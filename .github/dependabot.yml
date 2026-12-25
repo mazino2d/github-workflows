@@ -4,6 +4,11 @@ updates:
     directories: ["/", "/actions/*"]
     schedule:
       interval: weekly
+    # "fix" makes release-please open a release for the bump. Callers use @v1,
+    # which only moves on a release, so "build" bumps never reached them.
+    commit-message:
+      prefix: fix
+      include: scope
     groups:
       actions:
         patterns: ["*"]
