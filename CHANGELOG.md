@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.1](https://github.com/mazino2d/github-workflows/compare/v1.3.0...v1.3.1) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** release action bumps so v1 callers receive them ([#14](https://github.com/mazino2d/github-workflows/issues/14)) ([21101aa](https://github.com/mazino2d/github-workflows/commit/21101aa6ec0917d3e09fc934107c7c2ad36a1463))
+
 ## [1.3.0](https://github.com/mazino2d/github-workflows/compare/v1.2.0...v1.3.0) (2026-11-23)
 
 
