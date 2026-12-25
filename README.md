@@ -83,3 +83,5 @@ mkdocs serve
   action therefore reaches them only after it has been released.
 - Use conventional commit messages. release-please opens the release PR, and
   merging it tags `vX.Y.Z` and moves `v1` to the same commit.
+- Dependabot's action bumps are `fix(deps)` commits, so they are released too.
+  Callers get them once the release PR is merged.
